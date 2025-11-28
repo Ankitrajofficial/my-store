@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard | My Store</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav class="navbar">
+                <a href="index.html" class="logo">MyStore. Admin</a>
+                <ul class="nav-links">
+                    <li><a href="index.html" class="nav-link">Back to Store</a></li>
+                </ul>
+                <div class="nav-actions">
+                    <div id="user-dropdown" class="user-dropdown">
+                        <!-- User info will be injected here -->
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container" style="padding-top: 4rem; padding-bottom: 4rem;">
+        <div class="auth-wrapper" style="max-width: 800px; margin: 0 auto; background: var(--surface); border-radius: var(--radius); padding: 2rem; box-shadow: var(--shadow-lg); border: 1px solid var(--border);">
+            <div class="auth-header" style="text-align: center; margin-bottom: 2rem;">
+                <h2 class="auth-title" style="color: var(--text-main); font-size: 2rem;">Upload New Product</h2>
+                <p class="auth-subtitle">Add a new digital asset to your store.</p>
+            </div>
+
+            <form id="upload-form">
+                <div class="input-group">
+                    <input type="text" id="product-name" class="input-field" required placeholder=" " style="color: var(--text-main); border-bottom-color: var(--border);">
+                    <label for="product-name" class="input-label">Product Name</label>
+                </div>
+
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem;">
+                    <div class="input-group">
+                        <input type="number" id="product-price" class="input-field" required placeholder=" " step="0.01" style="color: var(--text-main); border-bottom-color: var(--border);">
+                        <label for="product-price" class="input-label">Price ($)</label>
+                    </div>
+                    
+                    <div class="input-group">
+                        <select id="product-category" class="input-field" required style="color: var(--text-main); border-bottom-color: var(--border);">
+                            <option value="" disabled selected>Select Category</option>
+                            <option value="Design">Design (UI Kits, Icons)</option>
+                            <option value="Development">Development (Templates)</option>
+                            <option value="Instagram">Instagram</option>
+                            <option value="Education">Education</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="input-group">
+                    <textarea id="product-description" class="input-field" required placeholder=" " rows="3" style="color: var(--text-main); border-bottom-color: var(--border); resize: vertical;"></textarea>
+                    <label for="product-description" class="input-label">Description</label>
+                </div>
+
+                <div class="input-group">
+                    <input type="url" id="product-image" class="input-field" required placeholder=" " style="color: var(--text-main); border-bottom-color: var(--border);">
+                    <label for="product-image" class="input-label">Image URL (e.g., https://placehold.co/600x400)</label>
+                    <p style="font-size: 0.8rem; color: var(--text-muted); margin-top: 0.5rem;">Tip: Use <a href="https://placehold.co" target="_blank" style="color: var(--primary);">placehold.co</a> for testing.</p>
+                </div>
+
+                <div class="input-group">
+                    <input type="text" id="product-file" class="input-field" required placeholder=" " style="color: var(--text-main); border-bottom-color: var(--border);">
+                    <label for="product-file" class="input-label">File Name / URL (e.g., my-file.zip)</label>
+                </div>
+
+                <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 1rem;">Upload Product</button>
+            </form>
+        </div>
+    </main>
+
+    <script src="admin.js"></script>
+</body>
+</html>

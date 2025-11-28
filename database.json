@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1764156692245,
+    "name": "Curl User",
+    "email": "curl@test.com",
+    "password": "password123"
+  },
+  {
+    "id": 1764164361281,
+    "name": "Test User",
+    "email": "signup_test@example.com",
+    "password": "password123"
+  }
+]

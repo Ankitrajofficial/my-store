@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign In | My Store</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://accounts.google.com/gsi/client" async defer></script>
+</head>
+<body class="auth-body">
+    <div class="split-screen">
+        <!-- Left Side: Visual -->
+        <div class="auth-visual">
+            <div class="visual-content">
+                <h1 class="visual-title">Welcome to the<br>Future of Digital.</h1>
+                <p class="visual-text">Access your premium assets, templates, and tools. Elevate your creative workflow today.</p>
+            </div>
+        </div>
+
+        <!-- Right Side: Form -->
+        <div class="auth-content">
+            <div class="auth-wrapper">
+                <div class="auth-header">
+                    <h2 class="auth-title">Sign In</h2>
+                    <p class="auth-subtitle">Enter your details to continue</p>
+                </div>
+
+                <form id="login-form">
+                    <div class="input-group">
+                        <input type="email" id="email" class="input-field" required placeholder=" ">
+                        <label for="email" class="input-label">Email Address</label>
+                    </div>
+
+                    <div class="input-group">
+                        <input type="password" id="password" class="input-field" required placeholder=" ">
+                        <label for="password" class="input-label">Password</label>
+                    </div>
+
+                    <p id="error-msg" class="error-msg" style="display: none; color: #ff4444; margin-bottom: 1rem; font-size: 0.9rem;"></p>
+
+                    <button type="submit" class="btn-auth">Sign In</button>
+
+                    <div class="auth-divider">
+                        <span>OR</span>
+                    </div>
+
+                    <!-- Google Sign-In -->
+                    <div id="g_id_onload"
+                         data-client_id="603456067130-cgnsgkgd9jkv0ssbstqcugbfinllk3j7.apps.googleusercontent.com"
+                         data-callback="handleCredentialResponse"
+                         data-auto_select="false">
+                    </div>
+                    <div class="g_id_signin"
+                         data-type="standard"
+                         data-size="large"
+                         data-theme="filled_black"
+                         data-text="sign_in_with"
+                         data-shape="rectangular"
+                         data-logo_alignment="left"
+                         data-width="100%">
+                    </div>
+                    
+                    <button type="button" id="demo-login-btn" class="btn-auth" style="background: #333; margin-top: 1rem; display: flex; align-items: center; justify-content: center; gap: 0.5rem;">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+                        Sign in as Demo User
+                    </button>
+                </form>
+
+                <div class="auth-footer">
+                    <p>New here? <a href="signup.html">Create an Account</a></p>
+                    <p style="margin-top: 1rem;"><a href="index.html" style="opacity: 0.7; font-size: 0.9rem;">← Back to Store</a></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="auth.js"></script>
+</body>
+</html>
